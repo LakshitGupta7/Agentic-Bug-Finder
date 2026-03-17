@@ -1,36 +1,29 @@
-# Python cache
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
-venv/
+*.py[cod]
+*$py.class
 .venv/
 env/
+venv/
+ENV/
+.env
 
-# IDE
+# Local Storage / DB
+server/storage/
+*.csv
+!samples.csv
+
+# Large Models / Assets
+server/embedding_model/
+*.pptx
+*.pptm
+
+# IDEs / Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS files
+# OS specific
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# Output files
-output.csv
-
-# Large server artifacts (provided separately)
-server/embedding_model/
-server/storage/
-
-# Huggingface / model cache
-.cache/
-huggingface/
-
-# Temporary files
-*.tmp
-*.temp
